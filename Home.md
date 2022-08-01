@@ -1,7 +1,17 @@
-Welcome to the Vuln-Assessment-Analyst wiki!
+# Welcome to the Vuln-Assessment-Analyst wiki!
 
-How to build a local lab:
-## The rest of this discussion is for professionals who want direction
+## How to build a local lab:
+### Start with
+* Installing either free Virtualbox or VMWARE
+* Installing Virtualbox - (problems with supporting older  32 bit images) https://www.virtualbox.org/wiki/Downloads
+* Installing VMWARE https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html
+* Installing Kali https://www.kali.org/get-kali/#kali-virtual-machines
+* downloading metasploitable3 2 prebuilts (10GB)
+* https://ceh-v11-20220609.s3.amazonaws.com/CEHv11-metasploitable3-win2k8.ova
+* https://ceh-v11-20220609.s3.amazonaws.com/Metasploitable3-ub1404.ova
+
+
+## This discussion is for professionals who want direction
 
 <br><b>Professionals have many choices:</b>
 <br>Time, money, and convenience are inputs to your professional setup choices. You cannot skimp on software and hardware of the testing environment because it must be very close to the real environment. We do not practice on our clients without practicing in our personal lab. This set up below is based upon 20 years of experience. Variations on this setup cost more time than they are worth. Build your own, support your own. To be clear: there is no support or troubleshooting by your instructor - if you need that see Certification seeker above.
