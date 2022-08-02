@@ -12,7 +12,7 @@
 
 ### Local lab Mac/ VMware / Networking
 * Remove extra network interfaces
-* If on import you might run into problems watch this https://vimeo.com/735791610
+* Only if on import you run into problems watch this https://vimeo.com/735791610
 
 
 ## This discussion is for professionals who want direction
