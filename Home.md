@@ -9,7 +9,10 @@
 * downloading metasploitable3 2 prebuilts (10GB)
 * https://ceh-v11-20220609.s3.amazonaws.com/CEHv11-metasploitable3-win2k8.ova
 * https://ceh-v11-20220609.s3.amazonaws.com/Metasploitable3-ub1404.ova
-* you might need https://developer.vmware.com/web/tool/4.4.0/ovf to convert ova to vmx
+
+### Local lab Mac/ VMware / Networking
+* Remove extra network interfaces
+* If on import you might run into problems watch this https://vimeo.com/735791610
 
 
 ## This discussion is for professionals who want direction
