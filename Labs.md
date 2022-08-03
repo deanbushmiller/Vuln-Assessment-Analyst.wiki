@@ -12,14 +12,17 @@
 * https://www.kali.org/tools/seclists/
 # Homework: test lab setup & shutdown machine after testing
 # Day 2
-
-## Scan, Colllect & Document what services are we running on victims?
-### Victim IP addresses: 10.0.0.10 & 10.0.0.21 (2)
-### Using Metasploit and Nmap together as a scanner
+* You are doing what a tester does.
+* You are need to put in 1000 hours of deliberate practice to be a pen tester
+* This is a walk in the park, not building a park
+## Scan, Collect & Document what services are we running on victims?
+* Victim IP addresses: 10.0.0.10 & 10.0.0.21 (2)
+* Using Metasploit and Nmap together as a scanner
 
 * IN KALI
 * 	@ $
 * 		bash
+* this is an insecure shortcut for production systems
 * 		sudo -i
 * 	@ root
 * 		msfconsole
@@ -55,15 +58,16 @@
 * Using hydra
 * From Scan: Port 21 & 22 are open on .10 & .21
 * From seclist we have multiple list (one real short, one fake because the lab can't take 122 hrs)
-* make a targets list
+* make 2 target lists by echoing data into a file
 * IN KALI
 * 	@ root
 * 		echo '10.0.0.10:21' >> targetsFTP.txt
 * 		echo '10.0.0.21:21' >> targetsFTP.txt
 * 		echo '10.0.0.10:22' >> targetsSSH.txt && echo '10.0.0.21:22' >> targetsSSH.txt	
+* verify your file contents
 * 		cat targetsFTP.txt
 * 		cat targetsSSH.txt
-* you are in /usr/share/seclist (you should see 2 target files)
+* verify if you are in /usr/share/seclist (see 2 target files above)
 * 		ls
 * Use 1 famous list of passwords & a custom list
 * How long does first take?
@@ -73,13 +77,14 @@
 * Who do we get?
 * Document
 * IN Artifact repository Manually (google sheet/ your copy and paste)
-* 	Copy output to Vuln tab (still unconfirmed)
+* 	Copy output to Vulnerabilities 1 tab (still unconfirmed)
 * 	Reformat
 * !!!done!!!	
 ### Vulnerability search: for three found
 * 	ProFTPD 1.3.5
 * 	Oracle Glassfish Application Server
-* 	wap-wsp
+* 	wap-wsp / port 9200
+* 	(for last one google: what is wap-wsp / port 9200)
 * Research using:
 * 	https://nvd.nist.gov/vuln/search or https://www.cvedetails.com/
 * 	https://www.exploit-db.com/
@@ -91,7 +96,12 @@
 * Start a SSH instance and escalate priv.
 * IN KALI
 * 	@ root
-* 		ssh -
+* 		ssh 10.0.0.21 -l boba_fett
+* 	Supply password from your Artifact's sheet
+* 		CTRL Z
+* You now have a remote shell on the windows victim ( it will NOT act like your Kali terminal)
+* What you can do depends on microsoft administrator skills.
+* 	
 * Exploit port 9200
 * IN KALI
 * 	@ msf6>
@@ -103,8 +113,9 @@
 * 		set RHOST
 * 		set LHOST
 * 		set RPORT
-* 		set LPORT
-* normally we set PAYLOAD  but we are trying to verify exploit only
+* 		set LPORT 4444
+* normally we set PAYLOAD but we are trying to verify exploit only
 * 		run
+* returned message: Exploit completed, but no session was created.
 * !!!done!!!
 ## Repeat this 300 times and you have a full penetration test.
