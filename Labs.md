@@ -31,8 +31,9 @@
 * 		db_nmap -sS -A 10.0.0.10-21
 * 		services
 * Document
-* IN Artifact repository Manually (google sheet/ your copy and paste)
-* 	Copy output to Vulnerability 1 tab (still unconfirmed)
+* IN Artifact repository Manually (google sheet/ YOUR copy and paste)
+* 	Copy output to Vulnerabilities 1 tab (still unconfirmed)
+* https://docs.google.com/spreadsheets/d/1PMK589QX5tC9KAMsuoTnR2uVhEVh8830xJNC0N0zdyM/edit?usp=sharing
 * 	Reformat
 * IN KALI
 * 	@ msf6>
