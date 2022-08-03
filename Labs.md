@@ -12,12 +12,6 @@
 * https://www.kali.org/tools/seclists/
 # Homework: test lab setup & shutdown machine after testing
 # Day 2
-## Scan host
-* msfconsole
-* color true
-* db_nmap -sS -A 10.0.0.10-21
-* db_services
-## Vulnerability analysis and data collection
 
 ## Scan, Colllect & Document what services are we running on victims?
 ### Victim IP addresses: 10.0.0.10 & 10.0.0.21 (2)
@@ -35,27 +29,27 @@
 * 		services
 * Document
 * IN Artifact repository Manually (google sheet/ your copy and paste)
-* 	Copy output to Vuln tab (still unconfirmed)
+* 	Copy output to Vulnerability 1 tab (still unconfirmed)
 * 	Reformat
 * IN KALI
 * 	@ msf6>
-* 	exit
+* 		exit
 * !!!done!!!
 * Upload large password lists & expsec possible user list
 * IN KALI
 * 	@ root
-* 	apt -y install seclists
-* 	seclists -h
+* 		apt -y install seclists
+* 		seclists -h
 * Upload expsec possible user list & custom password list
 * Shortcut: I put cleaned expsec (this takes planning & process)
 * User list on AWS S3
 * ` Using wget & moving into correct directory
 * IN KALI
 * 	@ root
-* 	wget https://ceh-v11-20220609.s3.amazonaws.com/expsecusers.txt
-* 	mv expsecusers.txt /usr/share/seclists/Usernames/
-* 	wget https://ceh-v11-20220609.s3.amazonaws.com/expsec-passwords.txt
-* 	mv expsec-passwords.txt /usr/share/seclists/Passwords/
+* 		wget https://ceh-v11-20220609.s3.amazonaws.com/expsecusers.txt
+* 		mv expsecusers.txt /usr/share/seclists/Usernames/
+* 		wget https://ceh-v11-20220609.s3.amazonaws.com/expsec-passwords.txt
+* 		mv expsec-passwords.txt /usr/share/seclists/Passwords/
 * !!!done!!!	
 * Password Guessing against 2 targets running FTP & SSH
 * ` Using hydra
