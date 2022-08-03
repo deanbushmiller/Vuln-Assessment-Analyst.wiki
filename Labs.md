@@ -120,3 +120,5 @@
 * returned message: Exploit completed, but no session was created.
 * !!!done!!!
 ## Repeat this 300 times and you have a full penetration test.
+# SHUT DOWN ALL MACHINES IF YOU WANT TO KEEP PAYING AND RESTART LAB
+# DELETE CLOUD FORMATION & DETELE AMI'S TO STOP PAYING
