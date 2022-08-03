@@ -35,7 +35,7 @@
 * 	@ msf6>
 * 		exit
 * !!!done!!!
-* Upload large password lists & expsec possible user list
+### Upload large password lists & expsec possible user list
 * IN KALI
 * 	@ root
 * 		apt -y install seclists
@@ -51,8 +51,8 @@
 * 		wget https://ceh-v11-20220609.s3.amazonaws.com/expsec-passwords.txt
 * 		mv expsec-passwords.txt /usr/share/seclists/Passwords/
 * !!!done!!!	
-* Password Guessing against 2 targets running FTP & SSH
-* ` Using hydra
+### Password Guessing against 2 targets running FTP & SSH
+* Using hydra
 * From Scan: Port 21 & 22 are open on .10 & .21
 * From seclist we have multiple list (one real short, one fake because the lab can't take 122 hrs)
 * make a targets list
