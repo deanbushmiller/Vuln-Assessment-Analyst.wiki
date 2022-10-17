@@ -1,20 +1,23 @@
 # Day 1
-* Choose a lab setup (for after class setup)
+* You may do unsupported local lab
+* you should do AWS remote lab
 ## Reconnaissance 
 * Capture user information to build user list
 * As we go populate artifact sheet https://docs.google.com/spreadsheets/d/1YprfmzROSUkqpAfGRdNfcSO8mM0FarOXRJ6gg8rVGdg/edit?usp=sharing
 ## Recon of website expsec.us
 * Collect social media or public data
+* think of all the ways admins build user logins - populate user list on sheet
+* think of all ways to make a bad password, or login use to populate password list
+# Day 2
+* You are doing what a tester does.
+* You are need to put in 1000 hours of deliberate practice to be a pen tester
+* This is a walk in the park, not building a park
 ## Load Kali 
 * Load user list into Kali with wget https://ceh-v11-20220609.s3.amazonaws.com/expsecusers.txt
 * cat expsecusers.txt 
 ## Load password list into Kali
 * https://www.kali.org/tools/seclists/
 # Homework: test lab setup & shutdown machine after testing
-# Day 2
-* You are doing what a tester does.
-* You are need to put in 1000 hours of deliberate practice to be a pen tester
-* This is a walk in the park, not building a park
 ## Scan, Collect & Document what services are we running on victims?
 * Victim IP addresses: 10.0.0.10 & 10.0.0.21 (2)
 * Using Metasploit and Nmap together as a scanner
