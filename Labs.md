@@ -1,6 +1,6 @@
 # Day 1
 * You may do unsupported local lab
-* you should do AWS remote lab
+* You should do AWS remote lab
 ## Reconnaissance 
 * Capture user information to build user list
 * As we go populate artifact sheet https://docs.google.com/spreadsheets/d/1YprfmzROSUkqpAfGRdNfcSO8mM0FarOXRJ6gg8rVGdg/edit?usp=sharing
