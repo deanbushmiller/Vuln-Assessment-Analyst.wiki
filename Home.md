@@ -17,13 +17,11 @@
 		Userlist.txt
 		Passwordlist.txt
 
-
-Homework to prepare for day 2 - AWS lab running
+## Homework to prepare for day 2 - AWS lab running
 		https://github.com/deanbushmiller/Vuln-Assessment-Analyst#lab-setup-homework
-
-Objectives for day 2
+## Objectives for day 2
 		Collect services
-		Research sevices for exploitable vulnerabilities
+		Research services for exploitable vulnerabilities
 		Gain access login/pass with hydra
 		Exploit services with metasploit
 
