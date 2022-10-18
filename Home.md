@@ -1,6 +1,6 @@
 # Welcome to the Vuln-Assessment-Analyst wiki!
 
-## Day 2 recap
+## Day 1 recap
 	Process
 		http://www.pentest-standard.org/index.php/PTES_Technical_Guidelines
 	Documentation
