@@ -261,11 +261,13 @@ At this point, your account is clear of all resources created by this solution.
 * 	Oracle Glassfish Application Server
 * 	wap-wsp / port 9200
 * 	(for last one google: what is wap-wsp / port 9200)
-* Research using:
-* 	https://nvd.nist.gov/vuln/search or https://www.cvedetails.com/
+* Research using both:
+* 	https://nvd.nist.gov/vuln/search
 * 	https://www.exploit-db.com/
 * Document
 * IN Artifact repository Manually (google sheet/ your copy and paste)
+* Pretend you have all three of these in your organization
+* Which is worse and why?
 * !!!done!!!
 ### Exploit
 * We have SSH so we can do anything. But we are not.
