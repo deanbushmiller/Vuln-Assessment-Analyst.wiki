@@ -1,1 +1,0 @@
-* How connect to the AWS Kali instance without any local software https://vimeo.com/735817476
