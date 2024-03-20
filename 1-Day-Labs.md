@@ -3,7 +3,7 @@
 * You should do AWS remote lab
 ## Reconnaissance 
 * Capture user information to build user list
-* As we go populate artifact sheet https://docs.google.com/spreadsheets/d/1YprfmzROSUkqpAfGRdNfcSO8mM0FarOXRJ6gg8rVGdg/edit?usp=sharing
+* As we go populate artifact sheet https://docs.google.com/spreadsheets/d/1PMK589QX5tC9KAMsuoTnR2uVhEVh8830xJNC0N0zdyM/edit#gid=0
 ## Recon of website expsec.us
 * Collect social media or public data
 * think of all the ways admins build user logins - populate user list on sheet
