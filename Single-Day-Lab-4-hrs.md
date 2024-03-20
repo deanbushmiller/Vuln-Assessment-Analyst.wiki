@@ -4,7 +4,7 @@
 1. Do your technical labs using the setup below right after class ends
 1. Ask questions if you have problems
 
-# LAb setup is on main page of this github
+# Lab setup is on main page of this github
 # Labs for single 4 hour session
 ## Reconnaissance 
 * Capture user information to build user list
