@@ -1,4 +1,4 @@
-# Day 1
+# Part 1
 * You may do unsupported local lab
 * You should do AWS remote lab
 ## Reconnaissance 
@@ -8,7 +8,7 @@
 * Collect social media or public data
 * think of all the ways admins build user logins - populate user list on sheet
 * think of all ways to make a bad password, or login use to populate password list
-# Day 2
+# Part 2
 * You are doing what a tester does.
 * You are need to put in 1000 hours of deliberate practice to be a pen tester
 * This is a walk in the park, not building a park
@@ -18,6 +18,7 @@
 ## Load password list into Kali
 * https://www.kali.org/tools/seclists/
 # Homework: test lab setup & shutdown machine after testing
+# Since this is a one day class- you can do labs after & email for help
 ## Scan, Collect & Document what services are we running on victims?
 * Victim IP addresses: 10.0.0.10 & 10.0.0.21 (2)
 * Using Metasploit and Nmap together as a scanner
