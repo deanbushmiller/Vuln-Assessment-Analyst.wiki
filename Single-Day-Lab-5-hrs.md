@@ -17,6 +17,7 @@
 * You should record your reply in the google sheet
 * read the reply it has other hints
 * Send email craft something that is plausable, look at what their role is in the company. Ask them questions about their job.
+* If you have access to Ai interfaces try to craft a phishing email.
 ## Wait until I turn off the rate limiting rules before continuing.
 * Once you have collected passwords, test them as logins for expsec.us
 * Once you login with an account test, your ability to do activities on the site like new post or new pages
