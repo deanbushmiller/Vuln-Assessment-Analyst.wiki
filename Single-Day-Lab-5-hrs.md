@@ -5,7 +5,7 @@
 # Labs for single 5 hour session
 ## Reconnaissance 
 * Capture user information to build user list
-* As we go populate artifact sheet https://docs.google.com/spreadsheets/d/1YprfmzROSUkqpAfGRdNfcSO8mM0FarOXRJ6gg8rVGdg/
+* As we go populate artifact sheet https://docs.google.com/spreadsheets/d/1PKUTPte-TtIfNynMUmftrUnH6cjmmXOGzBUqm2UcN6w
 ## Recon of website expsec.us
 * Collect social media or public data
 * think of all the ways admins build user logins - populate user list on sheet
