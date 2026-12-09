@@ -2,7 +2,7 @@
 
 Prefer a list to the mind map? Work down this page from step 1. Each step opens the part of the lab page where the instructions are. This page holds no instructions of its own, so it never disagrees with the labs.
 
-Same class, as a picture: [class mind map](https://share.mindmanager.com/#publish/CDC7dP7m7VOXM-Ge3J1OpE7Lj2wAxLMrMOYIXQQ3). Your work goes in your copy of the artifact sheet (see [Your artifact sheet](Start-Here#your-artifact-sheet)).
+Same class, as a picture: [class mind map](https://share.mindmanager.com/#publish/eoNiiDqlQfveUdB479YEIAIesEndI_-Gv4Zz86IV). Your work goes in your copy of the artifact sheet (see [Your artifact sheet](Start-Here#your-artifact-sheet)).
 
 1. **Before class · [Start here](Start-Here)**
 2. [What you need](Start-Here#what-you-need)
