@@ -21,6 +21,7 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
 
    <ol start="9" type="1">
    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-00-Sign-the-Contract#mission">Mission</a></li>
+   <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-00-Sign-the-Contract#brocks-email">Brock's email</a> → <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/images/brock-kickoff-email.png">![Email from Brock Peter, CTO of EXPSEC, hiring the class to test EXPSEC's security today. It lists what you may test, what is hands off, the test window, and the three findings he wants back.</a> · <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Start-Here">Start here</a></li>
    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-00-Sign-the-Contract#steps">Steps</a> → <a href="https://docs.google.com/spreadsheets/d/1rdfS_fUI5Jcg8pzxSVRVFMpO7CGOvmtSytgwoUO3KP8/copy">Artifact sheet (make a copy)</a> · <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Start-Here">Start here</a></li>
    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-00-Sign-the-Contract#done-when">Done when</a></li>
    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-00-Sign-the-Contract#badges">Badges</a></li>
@@ -29,9 +30,9 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
 
 <!-- -->
 
-14. **Block 1 · 0:00 · You're hired · [Lab 01 – First look](Lab-01-First-Look)**
+15. **Block 1 · 0:00 · You're hired · [Lab 01 – First look](Lab-01-First-Look)**
 
-    <ol start="15" type="1">
+    <ol start="16" type="1">
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-01-First-Look#mission">Mission</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-01-First-Look#steps">Steps</a> → <a href="https://expsec.us">expsec.us</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-01-First-Look#done-when">Done when</a></li>
@@ -43,9 +44,9 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
 
 <!-- -->
 
-22. **Block 2 · 0:30 · Footprint the target · [Lab 02 – Footprint with a browser](Lab-02-Footprint-with-a-Browser)**
+23. **Block 2 · 0:30 · Footprint the target · [Lab 02 – Footprint with a browser](Lab-02-Footprint-with-a-Browser)**
 
-    <ol start="23" type="1">
+    <ol start="24" type="1">
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-02-Footprint-with-a-Browser#mission">Mission</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-02-Footprint-with-a-Browser#where-to-record">Where to record</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-02-Footprint-with-a-Browser#steps">Steps</a></li>
@@ -63,9 +64,9 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
 
 <!-- -->
 
-36. **Block 3 · 1:00 · Meet the employees · [Lab 03 – Who works here?](Lab-03-Who-Works-Here)**
+37. **Block 3 · 1:00 · Meet the employees · [Lab 03 – Who works here?](Lab-03-Who-Works-Here)**
 
-    <ol start="37" type="1">
+    <ol start="38" type="1">
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-03-Who-Works-Here#mission">Mission</a> → <a href="https://blog.talosintelligence.com/year-in-review-ransomware/">Talos year in review</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-03-Who-Works-Here#steps">Steps</a></li>
     <li>↳ <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-03-Who-Works-Here#a-the-directory">A. The directory</a> → <a href="https://expsec.us/company-directory/">expsec.us/company-directory</a></li>
@@ -81,9 +82,9 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
 
 <!-- -->
 
-48. **Block 4 · 1:30 · Think like a bad password · [Lab 04 – Think like a bad password](Lab-04-Think-Like-a-Bad-Password)**
+49. **Block 4 · 1:30 · Think like a bad password · [Lab 04 – Think like a bad password](Lab-04-Think-Like-a-Bad-Password)**
 
-    <ol start="49" type="1">
+    <ol start="50" type="1">
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-04-Think-Like-a-Bad-Password#mission">Mission</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-04-Think-Like-a-Bad-Password#why-short">Why short?</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-04-Think-Like-a-Bad-Password#steps">Steps</a></li>
@@ -101,9 +102,9 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
 
 <!-- -->
 
-62. **Block 5 · 2:00 · Is anyone there? · [Lab 05 – Is anyone there?](Lab-05-Is-Anyone-There)**
+63. **Block 5 · 2:00 · Is anyone there? · [Lab 05 – Is anyone there?](Lab-05-Is-Anyone-There)**
 
-    <ol start="63" type="1">
+    <ol start="64" type="1">
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-05-Is-Anyone-There#mission">Mission</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-05-Is-Anyone-There#ground-rules-read-these-first">Ground rules (read these first)</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-05-Is-Anyone-There#steps">Steps</a></li>
@@ -120,9 +121,9 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
 
 <!-- -->
 
-75. **Block 6 · 2:30 · Knock knock · [Lab 06 – Knock knock](Lab-06-Knock-Knock)**
+76. **Block 6 · 2:30 · Knock knock · [Lab 06 – Knock knock](Lab-06-Knock-Knock)**
 
-    <ol start="76" type="1">
+    <ol start="77" type="1">
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-06-Knock-Knock#mission">Mission</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-06-Knock-Knock#wait-for-go">Wait for GO</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-06-Knock-Knock#ground-rules">Ground rules</a> → <a href="https://expsec.us/wp-login.php">expsec.us/wp-login.php</a></li>
@@ -138,9 +139,9 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
 
 <!-- -->
 
-87. **Block 7 · 3:00 · What can I do now? · [Lab 07 – What can I do now?](Lab-07-What-Can-I-Do-Now)**
+88. **Block 7 · 3:00 · What can I do now? · [Lab 07 – What can I do now?](Lab-07-What-Can-I-Do-Now)**
 
-    <ol start="88" type="1">
+    <ol start="89" type="1">
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-07-What-Can-I-Do-Now#mission">Mission</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-07-What-Can-I-Do-Now#ground-rules">Ground rules</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-07-What-Can-I-Do-Now#steps">Steps</a></li>
@@ -153,9 +154,9 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
 
 <!-- -->
 
-96. **Block 8 · 3:30 · Scan like you mean it · [Lab 08 – Read the scans](Lab-08-Read-the-Scans)**
+97. **Block 8 · 3:30 · Scan like you mean it · [Lab 08 – Read the scans](Lab-08-Read-the-Scans)**
 
-    <ol start="97" type="1">
+    <ol start="98" type="1">
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-08-Read-the-Scans#mission">Mission</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-08-Read-the-Scans#before-the-lab-recording-assignment-3-minutes">Before the lab: recording assignment (3 minutes)</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-08-Read-the-Scans#the-scans">The scans</a> → <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/tree/master/ARTIFACTS">ARTIFACTS folder</a></li>
@@ -170,9 +171,9 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
 
 <!-- -->
 
-107. **Block 9 · 4:00 · Which hole matters most? · [Lab 09 – CVE hunt](Lab-09-CVE-Hunt)**
+108. **Block 9 · 4:00 · Which hole matters most? · [Lab 09 – CVE hunt](Lab-09-CVE-Hunt)**
 
-     <ol start="108" type="1">
+     <ol start="109" type="1">
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-09-CVE-Hunt#mission">Mission</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-09-CVE-Hunt#the-three-suspects">The three suspects</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-09-CVE-Hunt#where-to-look">Where to look</a> → <a href="https://nvd.nist.gov/vuln/search">nvd.nist.gov/vuln/search</a> · <a href="https://www.first.org/epss/">www.first.org/epss</a> · <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">www.cisa.gov/known-exploited-vulnerabilities-catalog</a> · <a href="https://www.exploit-db.com/">www.exploit-db.com</a> · <a href="https://www.rapid7.com/db/">www.rapid7.com/db</a></li>
@@ -187,9 +188,9 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
 
 <!-- -->
 
-118. **Block 10 · 4:30 · AI changed the game; tell the client · [Lab 10 – Tell the client](Lab-10-Tell-the-Client)**
+119. **Block 10 · 4:30 · AI changed the game; tell the client · [Lab 10 – Tell the client](Lab-10-Tell-the-Client)**
 
-     <ol start="119" type="1">
+     <ol start="120" type="1">
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-10-Tell-the-Client#mission">Mission</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-10-Tell-the-Client#a-good-finding-has-six-parts">A good finding has six parts</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-10-Tell-the-Client#steps">Steps</a></li>
@@ -201,9 +202,9 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
 
 <!-- -->
 
-126. **4:55 · Your next 30 days · [Your next 30 days](Your-Next-30-Days)**
+127. **4:55 · Your next 30 days · [Your next 30 days](Your-Next-30-Days)**
 
-     <ol start="127" type="1">
+     <ol start="128" type="1">
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Your-Next-30-Days#mission-1--practise-on-targets-built-for-it-this-week">Mission 1 · Practise on targets built for it (this week)</a> → <a href="https://portswigger.net/web-security">portswigger.net/web-security</a> · <a href="https://overthewire.org/wargames/bandit/">overthewire.org/wargames/bandit</a> · <a href="https://www.hackthebox.com">www.hackthebox.com</a> · <a href="https://tryhackme.com">tryhackme.com</a> · <a href="https://google-gruyere.appspot.com/">google-gruyere.appspot.com</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Your-Next-30-Days#mission-2--build-your-own-lab-weeks-2-and-3">Mission 2 · Build your own lab (weeks 2 and 3)</a> → <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Build-Your-Own-Lab">Build your own lab</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Your-Next-30-Days#mission-3--write-one-finding-a-week-all-month">Mission 3 · Write one finding a week (all month)</a></li>
@@ -214,9 +215,9 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
 
 <!-- -->
 
-133. **After class · [Build your own lab](Build-Your-Own-Lab)**
+134. **After class · [Build your own lab](Build-Your-Own-Lab)**
 
-     <ol start="134" type="1">
+     <ol start="135" type="1">
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Build-Your-Own-Lab#option-1--free-and-local-most-people-start-here">Option 1 · Free and local (most people start here)</a> → <a href="https://www.virtualbox.org/wiki/Downloads">www.virtualbox.org/wiki/Downloads</a> · <a href="https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion">www.vmware.com/products/desktop-hypervisor/workstation-and-fusion</a> · <a href="https://www.kali.org/get-kali/#kali-virtual-machines">www.kali.org/get-kali/#kali-virtual-machines</a> · <a href="https://github.com/rapid7/metasploitable3">github.com/rapid7/metasploitable3</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Build-Your-Own-Lab#option-2--deans-aws-range-what-dean-demos-in-class">Option 2 · Dean's AWS range (what Dean demos in class)</a> → <a href="https://github.com/deanbushmiller/CEH-bootcamp">github.com/deanbushmiller/CEH-bootcamp</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Build-Your-Own-Lab#option-3--practice-ranges-no-build-at-all">Option 3 · Practice ranges (no build at all)</a> → <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Your-Next-30-Days">Your next 30 days</a></li>
@@ -226,7 +227,7 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
 
 <!-- -->
 
-139. **Earlier versions of this class · [Archive](Archive)**
+140. **Earlier versions of this class · [Archive](Archive)**
 
 
-*139 steps. Built from the lab pages by `build-linear-lab.py`; do not edit this page by hand.*
+*140 steps. Built from the lab pages by `build-linear-lab.py`; do not edit this page by hand.*
