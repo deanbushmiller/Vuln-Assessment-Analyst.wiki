@@ -6,13 +6,7 @@
 
 No tester touches a keyboard before the contract is signed. Set up your engagement record and agree to the rules.
 
-## Brock's email
-
-This email from your client starts the engagement. Read it before you sign anything.
-
-[![Email from Brock Peter, CTO of EXPSEC, hiring the class to test EXPSEC's security today. It lists what you may test, what is hands off, the test window, and the three findings he wants back.](images/brock-kickoff-email.png)](images/brock-kickoff-email.png)
-
-The email is Brock's short version. The full rules you agree to are on the [Start here](Start-Here) page.
+Your client's email starts the engagement. [Click here to see Brock's email](Lab-Images#lab-00-brocks-email), and read it before you sign anything.
 
 ## Steps
 

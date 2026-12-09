@@ -4,6 +4,8 @@
 
 **[Linear lab](Linear-Lab)** (the whole day as one list)
 
+**[Lab images](Lab-Images)**
+
 **Labs**
 - [00 Sign the contract](Lab-00-Sign-the-Contract)
 - [01 First look](Lab-01-First-Look)
