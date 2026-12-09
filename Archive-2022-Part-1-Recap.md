@@ -1,3 +1,5 @@
+> **ARCHIVED.** This page is from an earlier class. Some steps are wrong and the lab range it needs is not running. Use the 2027 labs in the sidebar.
+
 ## Day 1 recap
 	Process
 		http://www.pentest-standard.org/index.php/PTES_Technical_Guidelines

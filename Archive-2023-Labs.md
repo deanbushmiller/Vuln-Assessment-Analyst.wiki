@@ -1,3 +1,5 @@
+> **ARCHIVED.** This page is from an earlier class. Some steps are wrong and the lab range it needs is not running. Use the 2027 labs in the sidebar.
+
 # Part 1
 * You may do unsupported local lab
 * You should do AWS remote lab

@@ -1,4 +1,34 @@
-## You must have lab running
+> **ARCHIVED.** This page is from an earlier class. Some steps are wrong and the lab range it needs is not running. Use the 2027 labs in the sidebar.
+
+# 5 Hour single class version
+1. Do your non-technical labs using browser & Google sheet input.
+1. Ask questions if you have problems
+
+# Labs for single 5 hour session
+## Reconnaissance 
+* Capture user information to build user list
+* As we go populate artifact sheet https://docs.google.com/spreadsheets/d/1PKUTPte-TtIfNynMUmftrUnH6cjmmXOGzBUqm2UcN6w
+## Recon of website expsec.us
+* Collect social media or public data
+* think of all the ways admins build user logins - populate user list on sheet
+* think of all ways to make a bad password, or login use to populate password list
+## Social engineer via email
+* You need a disposable Gmail account; build one now. ( normall you would need 2 or more)
+* You must send separate emails, copy and paste is your friend (normally you would program this)
+* Find all email addresses on the expsec website try sending email to see if it is a live account. Use a subject of test expsec
+* You should record your reply in the google sheet
+* read the reply it has other hints
+* Send email craft something that is plausable, look at what their role is in the company. Ask them questions about their job.
+* If you have access to Ai interfaces try to craft a phishing email.
+## Wait until I turn off the rate limiting rules before continuing.
+* Once you have collected passwords, test them as logins for expsec.us
+* Once you login with an account test, your ability to do activities on the site like new post or new pages
+* Record the specific capabilities of individual accounts in your Google artifact Sheet
+## Demonstration of Kali 
+* Load user list into Kali with wget https://ceh-v11-20220609.s3.amazonaws.com/expsecusers.txt
+* cat expsecusers.txt 
+## Load password list into Kali
+* https://www.kali.org/tools/seclists/
 ## Scan, Collect & Document what services are we running on victims?
 * Victim IP addresses: 10.0.0.10 & 10.0.0.21 (2)
 * Using Metasploit and Nmap together as a scanner
