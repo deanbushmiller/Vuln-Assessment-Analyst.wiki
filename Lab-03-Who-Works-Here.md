@@ -33,15 +33,6 @@ People are the way in. Ransomware crews got their initial access through valid a
 - All directory employees are in People.
 - The Usernames tab has at least 40 candidates, and you've marked your top 5.
 
-## Badges
-
-| Badge | Points | Proof in chat |
-|---|---|---|
-| Mismatch Spotter | 10 | What's odd about the directory, in one sentence |
-| Head Hunter | 10 | "People = 15, Usernames = N" |
-| Leak Finder | 10 | One thing the job ad or the support page leaks that an attacker would use |
-| Username Oracle | 10 | How many real login names the author pages gave you, even though the users API is blocked |
-
 ## Hints
 
 - WordPress lets people log in with a username **or** an email address.
@@ -56,3 +47,8 @@ Ask an AI tool to "list 10 common corporate username formats with examples for t
 ## Real world
 
 LinkedIn, job ads, conference talks and the company's own website give you the org chart. Tools such as theHarvester and Maltego automate this, but a tester who reads the pages still finds what the tools miss, such as a pattern in the names.
+
+## Take this to the next lab
+
+1. Your **Usernames** tab list of candidate logins, with your top 5 marked: Lab 04 builds passwords for these people, and Lab 06 picks its top 3 usernames from it.
+2. Your **People** tab (positions, email addresses and the culture notes from the job ad): Lab 04 takes password ingredients from it, and Lab 05 picks its email targets and pretext from the positions.

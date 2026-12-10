@@ -43,14 +43,6 @@ Both are in the repo's [ARTIFACTS folder](https://github.com/deanbushmiller/Vuln
 - At least 15 services in the Services tab.
 - One disagreement marked, with two possible reasons.
 
-## Badges
-
-| Badge | Points | Proof in chat |
-|---|---|---|
-| Inventory | 10 | "Services = N, admin interfaces = N" |
-| Spot the Difference | 15 | The port the scans disagree on, and your best reason why |
-| Head Count | 5 | "Scan B: N addresses scanned, N hosts up" |
-
 ## Hints
 
 - Note the date and time of each scan.
@@ -64,3 +56,8 @@ Paste **one line** of scan output (never a whole report, never real client data)
 ## Real world
 
 Scanners disagree all the time: services restart, firewalls change, a scan times out. Testers note when and how each result was collected, because "the scanner said so" doesn't hold up in front of a client who says "that port was never open".
+
+## Take this to the next lab
+
+1. Your **Services** inventory, with versions: Lab 09 picks three of its services, matches each version to a CVE and ranks them.
+2. Your **Services** admin-interface marks: Lab 09's Business impact column asks what an admin console would control. Keep the whole tab, because [Your next 30 days](Your-Next-30-Days) Mission 2 has you scan your own lab and compare.

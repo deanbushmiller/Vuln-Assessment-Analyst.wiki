@@ -20,19 +20,17 @@ Your client's email starts the engagement. [Click here to see Brock's email](Lab
    - Attacker platform: "Browser only" plus your browser name and version (Help > About)
 4. Read the **Rules of engagement** on the [Start here](Start-Here) page. Copy the in-scope and out-of-scope lists into the Engagement tab in your own words, one line each.
 5. Set **Scope agreed** to Y, and type `I agree to stay in scope` in chat if you have not already.
-6. Open the **Scoreboard** tab and look at the badges you can earn today.
 
 ## Done when
 
 - Your copy exists and is named.
 - The Engagement tab has the client, contact, window and scope lines, with Scope agreed = Y.
 
-## Badges
-
-| Badge | Points | Proof in chat |
-|---|---|---|
-| Signed | 5 | `BADGE Signed – scope agreed` |
-
 ## Real world
 
 A real scope document names IP ranges, domains, test dates, emergency contacts, what to do if you find evidence of a real breach, and who signs. It is signed by someone with the authority to approve testing of those systems. "My manager said it was fine" is not authorization.
+
+## Take this to the next lab
+
+1. Your **Engagement** tab scope lines, in scope and out of scope: Lab 05 holds your emails to the in-scope mailboxes, and Lab 10 uses them to decide what belongs in Brock's report.
+2. Your **Engagement** tab attacker platform, "Browser only": Lab 02 keeps every lookup to what a normal visitor's browser sends, and you mark each Recon-Tech row passive or active.

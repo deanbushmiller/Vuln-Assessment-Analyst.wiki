@@ -29,13 +29,6 @@ Answer Brock's question: "What is wrong with our company's security?" Write thre
 
 Three complete rows in Findings, each with evidence.
 
-## Badges
-
-| Badge | Points | Proof in chat |
-|---|---|---|
-| Report Writer | 20 | Your best finding: title and fix |
-| AI Wrangler | 10 | One thing an AI tool got wrong today, and how you caught it |
-
 ## Hints
 
 - Write for Brock and for his CFO. If a finding needs a CVE number to make sense, it isn't written for the CFO yet.
@@ -44,3 +37,8 @@ Three complete rows in Findings, each with evidence.
 ## Real world
 
 The report is the product. The client never sees your terminal, only this document. A real report adds an executive summary, a methodology section, and the full evidence, delivered as an encrypted PDF. Raw artifacts are destroyed when the test ends, as agreed in the contract.
+
+## Take this to the next lab
+
+1. Your three **Findings** rows, each with evidence, a fix and a priority: this is your answer to Brock's question, the report he acts on next week.
+2. The six-part finding format in **Findings**: [Your next 30 days](Your-Next-30-Days) Mission 3 asks for one new finding a week in that format. Pick and date your missions in the **Next-30-Days** tab.

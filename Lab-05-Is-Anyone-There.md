@@ -45,14 +45,6 @@ Find out what EXPSEC's mail server tells you about its mailboxes, collect anythi
 - 5 test emails (including the made-up address) recorded with results.
 - One pretext email sent and recorded.
 
-## Badges
-
-| Badge | Points | Proof in chat |
-|---|---|---|
-| Catch-All | 10 | Did your made-up address bounce? What does that tell an attacker? |
-| Hint Collector | 15 | One useful fact from a reply (not a password) |
-| Smooth Talker | 15 | Paste your pretext's first sentence. Dean picks the best three. |
-
 ## Hints
 
 - No bounce is information too. So is silence: it can mean nobody is there, or that nothing in your email interested them.
@@ -66,3 +58,8 @@ Ask an AI tool to help you write a short, polite email from a "new contractor" a
 ## Real world
 
 Real social engineering tests are written into the contract, often with a list of approved targets and pretexts, and the client's HR and legal teams sign off. Tools such as GoPhish run whole campaigns. Criminal phishing kits now check whether an address is live before they show a fake login page ([The Hacker News, April 2025](https://thehackernews.com/2025/04/phishing-campaigns-use-real-time-checks.html)), which is the same step you just did by hand.
+
+## Take this to the next lab
+
+1. Your **Email-SE** rows (which addresses answered, what the replies said, and your pretext): Lab 10 turns them into an email or help-desk finding for Brock.
+2. Any password lead from a reply, recorded in **Credentials** but not yet tried: Lab 06 tests it by hand after Dean types GO, because a reply can lie.

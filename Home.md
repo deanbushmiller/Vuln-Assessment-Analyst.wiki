@@ -4,7 +4,7 @@ A five-hour, hands-on class by Dean Bushmiller, Expanding Security.
 
 You already work in security. Today you learn how a penetration tester thinks, by testing a real (fictional) company's website, people and servers with nothing but a browser and a spreadsheet.
 
-**→ [Start here](Start-Here)**: what you need, the rules of engagement, and how scoring works.
+**→ [Start here](Start-Here)**: what you need, the rules of engagement, and how to check your work.
 
 **→ [Linear lab](Linear-Lab)**: prefer a list to the mind map? Every part of every lab, in order, on one page.
 

@@ -48,14 +48,9 @@ Before you start, type this in chat: **I agree to stay in scope**
 
 If you are unsure whether something is in scope, ask in Q&A first. In real life that question keeps you out of jail.
 
-## How scoring works
+## How well did you do?
 
-Each lab lists badges with points. When you earn one:
-
-1. Type it in chat: `BADGE <name> – <one-line proof>`
-2. Mark it in your sheet's **Scoreboard** tab (column C = Y).
-
-Dean names the leaders at every break. The total possible is 300 points.
+At the end of each lab, check your sheet against the lab's **Done when** list. Dean asks "How well did you do?" and you answer in chat in one line. There are no points or badges: the sheet you take home is the result.
 
 ## AI assist
 

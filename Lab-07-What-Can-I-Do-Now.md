@@ -33,13 +33,6 @@ No working login? Pair up with someone who has one. They drive, and you both fil
 - A full capability row for at least one account.
 - A proof post or draft, with its link recorded.
 
-## Badges
-
-| Badge | Points | Proof in chat |
-|---|---|---|
-| Mapmaker | 15 | "<account initials> = <role>: posts Y, pages N, plugins N…" |
-| Proof Not Damage | 10 | Link to your proof post, and "no other changes" |
-
 ## Hints
 
 - If you can see Plugins or Appearance, you are probably looking at an administrator, and on most real sites that means you can run code on the server. That is where a real tester stops and calls the client.
@@ -48,3 +41,8 @@ No working login? Pair up with someone who has one. They drive, and you both fil
 ## Real world
 
 In a real test, proof is a screenshot with a timestamp and a harmless marker, agreed in advance. Testers also check password reuse: does this person use the same password elsewhere in scope (VPN, mail, cloud console)? That is often how one weak WordPress account becomes a domain compromise.
+
+## Take this to the next lab
+
+1. Your **Credentials** capability row and the role you worked out: Lab 10 uses it for the Impact part of a finding, what an attacker gets with that account.
+2. Your proof post link in **Credentials**: Lab 10 cites it as Evidence. Labs 08 and 09 move to Dean's practice lab, so they don't use anything from this lab.

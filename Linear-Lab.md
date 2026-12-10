@@ -10,7 +10,7 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Start-Here#what-you-need">What you need</a></li>
    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Start-Here#your-artifact-sheet">Your artifact sheet</a> → <a href="https://docs.google.com/spreadsheets/d/1rdfS_fUI5Jcg8pzxSVRVFMpO7CGOvmtSytgwoUO3KP8/copy">Artifact sheet (make a copy)</a></li>
    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Start-Here#rules-of-engagement">Rules of engagement</a> → <a href="https://expsec.us">expsec.us</a> · <a href="https://expsec.us/wp-login.php">expsec.us/wp-login.php</a></li>
-   <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Start-Here#how-scoring-works">How scoring works</a></li>
+   <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Start-Here#how-well-did-you-do">How well did you do?</a></li>
    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Start-Here#ai-assist">AI assist</a></li>
    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Start-Here#the-labs">The labs</a> → <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-00-Sign-the-Contract">Lab 00 – Sign the contract</a> · <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-01-First-Look">Lab 01 – First look</a> · <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-02-Footprint-with-a-Browser">Lab 02 – Footprint with a browser</a> · <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-03-Who-Works-Here">Lab 03 – Who works here?</a> · <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-04-Think-Like-a-Bad-Password">Lab 04 – Think like a bad password</a> · <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-05-Is-Anyone-There">Lab 05 – Is anyone there?</a> · <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-06-Knock-Knock">Lab 06 – Knock knock</a> · <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-07-What-Can-I-Do-Now">Lab 07 – What can I do now?</a> · <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-08-Read-the-Scans">Lab 08 – Read the scans</a> · <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-09-CVE-Hunt">Lab 09 – CVE hunt</a> · <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-10-Tell-the-Client">Lab 10 – Tell the client</a> · <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Your-Next-30-Days">Your next 30 days</a></li>
    </ol>
@@ -23,8 +23,8 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-00-Sign-the-Contract#mission">Mission</a> → <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-Images#lab-00-brocks-email">Click here to see Brock's email</a></li>
    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-00-Sign-the-Contract#steps">Steps</a> → <a href="https://docs.google.com/spreadsheets/d/1rdfS_fUI5Jcg8pzxSVRVFMpO7CGOvmtSytgwoUO3KP8/copy">Artifact sheet (make a copy)</a> · <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Start-Here">Start here</a></li>
    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-00-Sign-the-Contract#done-when">Done when</a></li>
-   <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-00-Sign-the-Contract#badges">Badges</a></li>
    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-00-Sign-the-Contract#real-world">Real world</a></li>
+   <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-00-Sign-the-Contract#take-this-to-the-next-lab">Take this to the next lab</a></li>
    </ol>
 
 <!-- -->
@@ -35,9 +35,9 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-01-First-Look#mission">Mission</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-01-First-Look#steps">Steps</a> → <a href="https://expsec.us">expsec.us</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-01-First-Look#done-when">Done when</a></li>
-    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-01-First-Look#badges">Badges</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-01-First-Look#hints">Hints</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-01-First-Look#real-world">Real world</a></li>
+    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-01-First-Look#take-this-to-the-next-lab">Take this to the next lab</a></li>
     <li><em>Break (5 minutes)</em></li>
     </ol>
 
@@ -54,10 +54,10 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
     <li>↳ <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-02-Footprint-with-a-Browser#c-what-software-runs-the-site">C. What software runs the site?</a> → <a href="https://sitereport.netcraft.com/?url=https://expsec.us">sitereport.netcraft.com/?url=https://expsec.us</a> · <a href="https://expsec.us/readme.html">expsec.us/readme.html</a></li>
     <li>↳ <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-02-Footprint-with-a-Browser#d-what-doors-are-open">D. What doors are open?</a> → <a href="https://expsec.us/robots.txt">expsec.us/robots.txt</a> · <a href="https://expsec.us/wp-login.php">expsec.us/wp-login.php</a> · <a href="https://expsec.us/xmlrpc.php">expsec.us/xmlrpc.php</a> · <a href="https://expsec.us/wp-json/">expsec.us/wp-json</a> · <a href="https://expsec.us/wp-json/wp/v2/users">expsec.us/wp-json/wp/v2/users</a> · <a href="https://expsec.us/wp-json/wp/v2/pages">expsec.us/wp-json/wp/v2/pages</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-02-Footprint-with-a-Browser#done-when">Done when</a></li>
-    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-02-Footprint-with-a-Browser#badges">Badges</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-02-Footprint-with-a-Browser#hints">Hints</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-02-Footprint-with-a-Browser#ai-assist-optional">AI assist (optional)</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-02-Footprint-with-a-Browser#real-world">Real world</a></li>
+    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-02-Footprint-with-a-Browser#take-this-to-the-next-lab">Take this to the next lab</a></li>
     <li><em>Break (5 minutes)</em></li>
     </ol>
 
@@ -72,10 +72,10 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
     <li>↳ <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-03-Who-Works-Here#b-pages-that-leak">B. Pages that leak</a></li>
     <li>↳ <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-03-Who-Works-Here#c-from-people-to-usernames">C. From people to usernames</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-03-Who-Works-Here#done-when">Done when</a></li>
-    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-03-Who-Works-Here#badges">Badges</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-03-Who-Works-Here#hints">Hints</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-03-Who-Works-Here#ai-assist-optional">AI assist (optional)</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-03-Who-Works-Here#real-world">Real world</a></li>
+    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-03-Who-Works-Here#take-this-to-the-next-lab">Take this to the next lab</a></li>
     <li><em>Break (5 minutes)</em></li>
     </ol>
 
@@ -92,10 +92,10 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
     <li>↳ <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-04-Think-Like-a-Bad-Password#c-mangle">C. Mangle</a></li>
     <li>↳ <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-04-Think-Like-a-Bad-Password#d-compare-2-minutes">D. Compare (2 minutes)</a> → <a href="https://github.com/danielmiessler/SecLists">github.com/danielmiessler/SecLists</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-04-Think-Like-a-Bad-Password#done-when">Done when</a></li>
-    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-04-Think-Like-a-Bad-Password#badges">Badges</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-04-Think-Like-a-Bad-Password#hints">Hints</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-04-Think-Like-a-Bad-Password#ai-assist-optional">AI assist (optional)</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-04-Think-Like-a-Bad-Password#real-world">Real world</a></li>
+    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-04-Think-Like-a-Bad-Password#take-this-to-the-next-lab">Take this to the next lab</a></li>
     <li><em>Break (5 minutes)</em></li>
     </ol>
 
@@ -111,10 +111,10 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
     <li>↳ <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-05-Is-Anyone-There#b-read-the-replies-3-minutes">B. Read the replies (3 minutes)</a></li>
     <li>↳ <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-05-Is-Anyone-There#c-one-pretext-email-7-minutes">C. One pretext email (7 minutes)</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-05-Is-Anyone-There#done-when">Done when</a></li>
-    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-05-Is-Anyone-There#badges">Badges</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-05-Is-Anyone-There#hints">Hints</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-05-Is-Anyone-There#ai-assist-optional">AI assist (optional)</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-05-Is-Anyone-There#real-world">Real world</a> → <a href="https://thehackernews.com/2025/04/phishing-campaigns-use-real-time-checks.html">The Hacker News, April 2025</a></li>
+    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-05-Is-Anyone-There#take-this-to-the-next-lab">Take this to the next lab</a></li>
     <li><em>Break (5 minutes)</em></li>
     </ol>
 
@@ -129,10 +129,10 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-06-Knock-Knock#steps">Steps</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-06-Knock-Knock#the-defenders-view">The defender's view</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-06-Knock-Knock#done-when">Done when</a></li>
-    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-06-Knock-Knock#badges">Badges</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-06-Knock-Knock#hints">Hints</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-06-Knock-Knock#ai-assist">AI assist</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-06-Knock-Knock#real-world">Real world</a></li>
+    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-06-Knock-Knock#take-this-to-the-next-lab">Take this to the next lab</a></li>
     <li><em>Break (5 minutes)</em></li>
     </ol>
 
@@ -145,9 +145,9 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-07-What-Can-I-Do-Now#ground-rules">Ground rules</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-07-What-Can-I-Do-Now#steps">Steps</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-07-What-Can-I-Do-Now#done-when">Done when</a></li>
-    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-07-What-Can-I-Do-Now#badges">Badges</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-07-What-Can-I-Do-Now#hints">Hints</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-07-What-Can-I-Do-Now#real-world">Real world</a></li>
+    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-07-What-Can-I-Do-Now#take-this-to-the-next-lab">Take this to the next lab</a></li>
     <li><em>Break (5 minutes)</em></li>
     </ol>
 
@@ -161,10 +161,10 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-08-Read-the-Scans#the-scans">The scans</a> → <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/tree/master/ARTIFACTS">ARTIFACTS folder</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-08-Read-the-Scans#steps">Steps</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-08-Read-the-Scans#done-when">Done when</a></li>
-    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-08-Read-the-Scans#badges">Badges</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-08-Read-the-Scans#hints">Hints</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-08-Read-the-Scans#ai-assist-optional">AI assist (optional)</a></li>
     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-08-Read-the-Scans#real-world">Real world</a></li>
+    <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-08-Read-the-Scans#take-this-to-the-next-lab">Take this to the next lab</a> → <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Your-Next-30-Days">Your next 30 days</a></li>
     <li><em>Break (5 minutes)</em></li>
     </ol>
 
@@ -178,10 +178,10 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-09-CVE-Hunt#where-to-look">Where to look</a> → <a href="https://nvd.nist.gov/vuln/search">nvd.nist.gov/vuln/search</a> · <a href="https://www.first.org/epss/">www.first.org/epss</a> · <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">www.cisa.gov/known-exploited-vulnerabilities-catalog</a> · <a href="https://www.exploit-db.com/">www.exploit-db.com</a> · <a href="https://www.rapid7.com/db/">www.rapid7.com/db</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-09-CVE-Hunt#steps">Steps</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-09-CVE-Hunt#done-when">Done when</a></li>
-     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-09-CVE-Hunt#badges">Badges</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-09-CVE-Hunt#hints">Hints</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-09-CVE-Hunt#ai-assist-optional">AI assist (optional)</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-09-CVE-Hunt#real-world">Real world</a></li>
+     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-09-CVE-Hunt#take-this-to-the-next-lab">Take this to the next lab</a></li>
      <li><em>Break (5 minutes)</em></li>
      </ol>
 
@@ -194,9 +194,9 @@ Same class, as a picture: [class mind map](https://share.mindmanager.com/#publis
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-10-Tell-the-Client#a-good-finding-has-six-parts">A good finding has six parts</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-10-Tell-the-Client#steps">Steps</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-10-Tell-the-Client#done-when">Done when</a></li>
-     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-10-Tell-the-Client#badges">Badges</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-10-Tell-the-Client#hints">Hints</a></li>
      <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-10-Tell-the-Client#real-world">Real world</a></li>
+     <li><a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Lab-10-Tell-the-Client#take-this-to-the-next-lab">Take this to the next lab</a> → <a href="https://github.com/deanbushmiller/Vuln-Assessment-Analyst/wiki/Your-Next-30-Days">Your next 30 days</a></li>
      </ol>
 
 <!-- -->

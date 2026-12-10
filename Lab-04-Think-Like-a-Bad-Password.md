@@ -42,17 +42,9 @@ The old version of this class did the math: with a 10-million-word list, one log
 - Three recipes written down.
 - A ranked top 20.
 
-## Badges
-
-| Badge | Points | Proof in chat |
-|---|---|---|
-| Recipe Reader | 10 | Your best recipe and the recon fact behind it |
-| Mangler | 10 | "Top 20 ready," plus your number 1 guess as a recipe, such as `Word+Number+Symbol` or `Name+Company+Number+Year` (never the guess itself) |
-
-Don't post real-looking passwords in chat. Other students get to do this lab too.
-
 ## Hints
 
+- Don't post real-looking passwords in chat. Other students get to do this lab too.
 - One employee's interests often match the whole company's culture.
 - People who work in a city often use its area code or ZIP code in passwords.
 - Characters, events and conventions people love make long, memorable and very guessable passwords.
@@ -65,3 +57,8 @@ Tools such as CUPP (Common User Passwords Profiler) and CeWL build wordlists fro
 ## Real world
 
 In a real test you would build this with tools (CeWL to scrape the site's words, CUPP or a mangling tool such as Mentalist to build variants) and run it with the client's lockout policy in mind. You still have to understand the recipe yourself, or the tool just makes a bigger generic list.
+
+## Take this to the next lab
+
+1. Your ranked top 20 in the **Passwords** tab (column H): Lab 06 tries them in that order, at most 20 per username.
+2. The year and number cells at the top of **Passwords**, which feed the default-password candidates in **Usernames** columns L to N: if Lab 05 shows you the rule, you set them, and Lab 06 tries the result.

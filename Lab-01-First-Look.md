@@ -18,12 +18,6 @@ Look at the target the way a visitor would. ABC: always be collecting.
 
 You have three observations in chat and in the sheet, each with a URL.
 
-## Badges
-
-| Badge | Points | Proof in chat |
-|---|---|---|
-| Sharp Eyes | 5 | Your three observations. Dean awards it for the ones nobody else spotted. |
-
 ## Hints
 
 - Look at who wrote each post and what they wrote about.
@@ -33,3 +27,8 @@ You have three observations in chat and in the sheet, each with a URL.
 ## Real world
 
 First impressions are data. Testers who write down everything early find the links between facts later, and that is how most real findings start.
+
+## Take this to the next lab
+
+1. Your three **Recon-Tech** rows, each with its URL: Lab 02 adds to the same tab, and Lab 04 goes back through it for password ingredients.
+2. Any name, email address or post author among your **Recon-Tech** observations: Lab 03 turns them into People rows and usernames, and Lab 06 comes back to the posts that earlier testing teams left behind.

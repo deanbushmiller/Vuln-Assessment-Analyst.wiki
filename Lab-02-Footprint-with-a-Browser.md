@@ -50,15 +50,6 @@ Work through as many questions as you can in 15 minutes. They get harder as you 
 
 You have at least 10 rows in Recon-Tech, each with how you found it.
 
-## Badges
-
-| Badge | Points | Proof in chat |
-|---|---|---|
-| Landlord | 5 | Hosting provider and region, plus how you know |
-| Postmaster | 5 | Mail provider, and what's missing from the mail security records |
-| Version Hunter | 10 | CMS name and exact version, plus where it leaked |
-| API Explorer | 10 | Name one page that's not in the menu and how you found it |
-
 ## Hints
 
 - Every lookup in this lab goes to a public service or to the site itself, exactly as a visitor's browser would. Nothing here is a scan.
@@ -71,3 +62,8 @@ Ask an AI tool: "Explain what an SPF record ending in ~all means and what a miss
 ## Real world
 
 Testers fill pages of notes from public sources before sending a single packet. The version number you just found is what a scanner would have found too, but you got it without anyone's logs noticing.
+
+## Take this to the next lab
+
+1. Your **Recon-Tech** mail rows (MX, SPF and DMARC): Lab 05 explains why you still don't fake the sender, and Lab 10 can turn them into a finding for Brock.
+2. Your **Recon-Tech** rows about the site's doors (the login page, the API results, and the pages wp-json lists that the menu doesn't): Lab 03 opens those hidden pages, and Lab 06 logs in at the login page you checked.
